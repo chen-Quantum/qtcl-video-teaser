@@ -1,4 +1,6 @@
-# Quantum-Inspired Video Temporal Control — Selected Results
+# Quantum-Inspired Video Temporal Control (selected results)
+
+**[Project page & video](https://chengadi.science/projects/qtcl-video-teaser/)** · **[Interactive demo](https://chengadi.science/projects/qtcl-video-teaser/#lab)** · [Results & scope](https://chengadi.science/projects/qtcl-video-teaser/#results)
 
 ![status](https://img.shields.io/badge/status-research%20preview-6d3fd1)
 ![type](https://img.shields.io/badge/type-public%20teaser-64748b)
