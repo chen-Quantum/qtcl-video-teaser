@@ -64,3 +64,9 @@ Part of my research portfolio → [chen-quantum.github.io/projects](https://chen
 
 Chen Gadi
 chengadi@mail.tau.ac.il
+
+## Run the interactive preview
+
+Change the measurement settings in the [browser demo](https://chengadi.science/projects/qtcl-video-teaser/#lab).
+To run the same controls locally, start `python3 -m http.server 8000 --bind 127.0.0.1` in the repository root and open [the local preview](http://127.0.0.1:8000/demo/).
+The [interactive module](demo/lab.js) runs in your browser.
